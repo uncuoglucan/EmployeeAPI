@@ -4,6 +4,7 @@ import com.cumhuriyet.hukumet.parti.dao.EmployeeDAO;
 import com.cumhuriyet.hukumet.parti.entity.Employee;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
 
 import java.util.List;
 
@@ -27,11 +28,13 @@ public class EmployeeServiceImpl implements EmployeeService {
         return employeeDAO.findById(theId);
     }
 
+    @Transactional
     @Override
     public Employee save(Employee theEmployee) {
         return employeeDAO.save(theEmployee);
     }
 
+    @Transactional
     @Override
     public void deleteById(int theId) {
         employeeDAO.deleteById(theId);
