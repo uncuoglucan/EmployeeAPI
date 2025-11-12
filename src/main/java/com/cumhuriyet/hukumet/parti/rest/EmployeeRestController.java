@@ -1,6 +1,5 @@
-package com.cumhuriyet.hukumet.parti.dao.rest;
+package com.cumhuriyet.hukumet.parti.rest;
 
-import com.cumhuriyet.hukumet.parti.dao.EmployeeDAO;
 import com.cumhuriyet.hukumet.parti.entity.Employee;
 import com.cumhuriyet.hukumet.parti.service.EmployeeService;
 import com.fasterxml.jackson.databind.ObjectMapper;
